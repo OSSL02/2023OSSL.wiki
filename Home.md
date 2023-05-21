@@ -9,7 +9,8 @@
 
 <img width="951" alt="image" src="https://github.com/OSSL02/2023OSSL/assets/109461985/f3b749c3-465b-4d05-b2f9-45526ab58363">
 
-
+**남은 자리와 주차장 현재 상황도 확인할 수 있습니다**
+<img width="951" alt="image" src="https://github.com/OSSL02/2023OSSL/assets/109461985/b06f9f5b-7299-4706-87ee-c9b3da2316c0">
 
 
 
