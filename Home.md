@@ -1,4 +1,4 @@
-##Welcome to the 2023OSSL 2분반 천주현 & 위인철 wiki!##
+**Welcome to the 2023OSSL 2분반 천주현 & 위인철 wiki!**
 
 
 주차장에 주차를 하고 싶다고요? 
