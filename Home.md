@@ -7,7 +7,7 @@
 
 **주차장 struct** 
 
-<img width="951" alt="image" src="https://github.com/OSSL02/2023OSSL/assets/109461985/e399f6e6-6c76-4e29-9d54-1d10ab66c27d">
+<img width="951" alt="image" src="https://github.com/OSSL02/2023OSSL/assets/109461985/f3b749c3-465b-4d05-b2f9-45526ab58363">
 
 
 
