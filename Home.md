@@ -11,10 +11,11 @@
 **0** Home 
 
 > #### **1. 서비스 ** 
->  >* [[프로젝트 설명]](https://github.com/OSSL02/2023OSSL/wiki/프로젝트-설명) <br>
+>  >* [[프로젝트 주제 및 설명]](https://github.com/OSSL02/2023OSSL/wiki/프로젝트-설명) <br>
 >  >* [[사용된 함수]](https://github.com/OSSL02/2023OSSL/wiki/사용된-함수)
 
 > #### **2. 협 업 **
+>  >*[각 함수 담당자 및 개발일정]
 >  >*[Issue를 통한 협업]
 
 
