@@ -15,7 +15,7 @@
 >  >* [[사용된 함수]](https://github.com/OSSL02/2023OSSL/wiki/사용된-함수)
 
 > #### **2. 협 업 **
->  >*[[각 함수 담당자 및 개발일정]](https://github.com/OSSL02/2023OSSL/wiki/각-함수-담당자-및-개발일정)
+>  >*[[각 함수 담당자 및 개발일정]](https://github.com/OSSL02/2023OSSL/wiki/각-함수-담당자-및-개발일정) <br>
 >  >*[Issue를 통한 협업]
 
 
