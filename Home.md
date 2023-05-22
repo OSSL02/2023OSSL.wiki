@@ -12,7 +12,7 @@
 
 > #### **1. 서비스 ** 
 >  >* [[프로젝트 설명]](https://github.com/OSSL02/2023OSSL/wiki/프로젝트-설명) <br>
->  >* [사용된 함수](https://github.com/OSSL02/2023OSSL/wiki/사용된-함수)
+>  >* [[사용된 함수]](https://github.com/OSSL02/2023OSSL/wiki/사용된-함수)
 
 > #### **2. 협 업 **
 >  >*[Issue를 통한 협업]
